@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    .navbar{
+       border: 2px black solid;
+       text-align: right;  
+       height: 80px;
+       width: 100%;
+       background-color: rgb(90, 14, 14);
+       position: sticky;
+       top: 0;
+        }    
+        .main-nav{
+        display: flex;
+        justify-content: space-between;
+        color: white;
+        text-decoration: none;
+        margin-top: 10px;
+        margin-left: 30px;
+        }   
+         .nav{
+       text-decoration: none;
+       color: white;
+       margin-right: 40px;
+       justify-content: space-between;
+    }
+    .head{
+        border: 2px solid transparent;
+        height: 650px;
+        width: 100%;
+        background-color: rgb(224, 198, 198);
+    }
+    .box{
+        border: 2px solid black;
+        height: 400px;
+        width: 300px;
+        margin-left: 600px;
+        margin-top: 100px;
+        border-radius: 30px;
+    }
+    .center{
+        text-align: center;
+    }
+    .line{
+        width: 80px;
+        background-color: black;
+    }
+    .b1{
+        border: 2px solid transparent;
+        height: 50px;
+        width: 70px;
+        margin-left: 110px;
+    }
+    .center1{
+        text-align: center;
+        margin-top: -1px;
+    }
+    .cen{
+        margin-top: 50px;
+        text-align: center;
+    }
+    .h1{
+        margin-left: 63px;
+    }
+    .sel{
+        margin-left: 100px;
+    }
+</style>
+<body>
+    <div class="navbar">
+     <a href="home.html" class="main-nav">MALABAR<br>Gold & Diamonds</a>
+     <a href="stores.html" class="nav">Stores</a>
+     <a href="country.html" class="nav">Country</a>
+     <a href="profile.html" class="nav">Profile</a>
+     <a href="wishlist.html" class="nav">Wishlists</a>
+     <a href="cart.html" class="nav">Cart</a>
+    </div>
+    <div class="head">
+        <div class="box">
+         <h3 class="center">Country and Currency</h3>
+         <hr class="line">
+         <div class="b1">
+            <img src="f1.webp" height="60px" width="70px">
+            <h4 class="center1">INDIA</h4>
+         </div>
+         <h2 class="cen">Select</h2>
+            <input type="number" placeholder="Currency" class="h1 ">
+                <br>
+                <br>
+                 <div class="sel">
+            <select id="" name="select INR">
+            <option>Select INR</option>
+            </div>
+            </select>
+        </div>
+    </div>
+</body>
+</html>
